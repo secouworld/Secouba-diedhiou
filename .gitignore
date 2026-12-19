@@ -1,0 +1,9 @@
+.vs/
+**/.vs/
+Thumbs.db
+.DS_Store
+*.log
+node_modules/
+vendor/
+__pycache__/
+*.pyc
