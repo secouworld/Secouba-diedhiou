@@ -27,3 +27,21 @@ Page de départ évolutive : chaque ajout futur (langage, outil, cours) se fait 
 
 ## Limites
 Un dépôt ne peut pas tout contenir : les forks sont des copies à jour des projets, pas des cours. Les projets à licence non libre (MongoDB, Redis récent, CockroachDB) ne sont volontairement pas copiés. Les forks `redbean` et `couchdb` n'ont pas été créés (déjà existant ou erreur) ; `couchdb` figure déjà dans la liste précédente.
+
+
+## Autres langages (copies sous secouworld)
+
+| Langage | Copies |
+|---|---|
+| TypeScript | [TypeScript](https://github.com/secouworld/TypeScript) · [DefinitelyTyped](https://github.com/secouworld/DefinitelyTyped) |
+| Java / Kotlin | [jdk](https://github.com/secouworld/jdk) · [spring-boot](https://github.com/secouworld/spring-boot) · [hibernate-orm](https://github.com/secouworld/hibernate-orm) · [kotlin](https://github.com/secouworld/kotlin) |
+| C / C++ | [llvm-project](https://github.com/secouworld/llvm-project) |
+| C# / .NET | [runtime](https://github.com/secouworld/runtime) · [efcore](https://github.com/secouworld/efcore) |
+| Go | [go](https://github.com/secouworld/go) · [gorm](https://github.com/secouworld/gorm) |
+| Rust | [rust](https://github.com/secouworld/rust) · [diesel](https://github.com/secouworld/diesel) · [sea-orm](https://github.com/secouworld/sea-orm) |
+| Ruby | [ruby](https://github.com/secouworld/ruby) · [rails](https://github.com/secouworld/rails) |
+| Swift | [swift](https://github.com/secouworld/swift) · [GRDB.swift](https://github.com/secouworld/GRDB.swift) |
+| PowerShell / Bash | [PowerShell](https://github.com/secouworld/PowerShell) |
+| Julia | [julia](https://github.com/secouworld/julia) |
+
+Documentation officielle : [typescriptlang.org](https://www.typescriptlang.org/docs/) · [dev.java](https://dev.java/learn/) · [learn.microsoft.com/dotnet](https://learn.microsoft.com/fr-fr/dotnet/) · [go.dev/doc](https://go.dev/doc/) · [Rust Book](https://doc.rust-lang.org/book/) · [ruby-lang.org](https://www.ruby-lang.org/fr/documentation/) · [swift.org/documentation](https://www.swift.org/documentation/) · [cppreference](https://en.cppreference.com/) · [docs.julialang.org](https://docs.julialang.org/)
