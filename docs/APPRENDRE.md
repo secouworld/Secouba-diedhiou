@@ -45,3 +45,18 @@ Un dépôt ne peut pas tout contenir : les forks sont des copies à jour des pro
 | Julia | [julia](https://github.com/secouworld/julia) |
 
 Documentation officielle : [typescriptlang.org](https://www.typescriptlang.org/docs/) · [dev.java](https://dev.java/learn/) · [learn.microsoft.com/dotnet](https://learn.microsoft.com/fr-fr/dotnet/) · [go.dev/doc](https://go.dev/doc/) · [Rust Book](https://doc.rust-lang.org/book/) · [ruby-lang.org](https://www.ruby-lang.org/fr/documentation/) · [swift.org/documentation](https://www.swift.org/documentation/) · [cppreference](https://en.cppreference.com/) · [docs.julialang.org](https://docs.julialang.org/)
+
+## Compléments (copies sous secouworld)
+
+| Domaine | Copies |
+|---|---|
+| PHP / Hack | [php-src](https://github.com/secouworld/php-src) · [hhvm](https://github.com/secouworld/hhvm) |
+| Dart / Flutter | [sdk](https://github.com/secouworld/sdk) · [flutter](https://github.com/secouworld/flutter) |
+| Scala | [scala3](https://github.com/secouworld/scala3) |
+| Elixir | [elixir](https://github.com/secouworld/elixir) · [phoenix](https://github.com/secouworld/phoenix) |
+| Haskell | [ghc](https://github.com/secouworld/ghc) |
+| Lua / Perl / R / Zig | [lua](https://github.com/secouworld/lua) · [perl5](https://github.com/secouworld/perl5) · [r-svn](https://github.com/secouworld/r-svn) · [zig](https://github.com/secouworld/zig) |
+| Docker / Kubernetes | [cli](https://github.com/secouworld/cli) · [moby](https://github.com/secouworld/moby) · [kubernetes](https://github.com/secouworld/kubernetes) |
+| SQL Server | [mssql-docker](https://github.com/secouworld/mssql-docker) · [go-mssqldb](https://github.com/secouworld/go-mssqldb) |
+
+Assembleur : pas de dépôt unique ; voir la documentation de [NASM](https://nasm.us/doc/) et [LLVM](https://llvm.org/docs/).
