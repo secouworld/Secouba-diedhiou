@@ -1,6 +1,6 @@
 # Secouba Diedhiou — projets et exercices
 
-[Index par langage](docs/INDEX-LANGAGES.md) · [Bases de données](docs/BASES-DE-DONNEES.md)
+[Index par langage](docs/INDEX-LANGAGES.md) · [Bases de données](docs/BASES-DE-DONNEES.md) · [Bases open source](docs/BASES-OPEN-SOURCE.md)
 
 Dépôt de travaux : HTML/CSS (Runtrack 1), PHP et SQL (Runtrack 2), JavaScript (Runtrack 3), génération de médias (`cloud/`, Python).
 
